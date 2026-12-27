@@ -73,34 +73,6 @@ Screen labels (Vietnamese → English): *Toạ độ X/Y/Z đặt* = set X/Y/Z (
 | Actuators | 3 × NEMA 23 stepper motors + drivers, 795 direct current (DC) spindle motor, Airtac 5/2 valve + slide cylinder |
 | Sensors | 9 × U-shaped optical sensors (home + limits), 100 PPR incremental encoder, emergency stop |
 
-## Repository structure
-
-```text
-.
-├── README.md
-├── docs/
-│   ├── Thesis_3DOF_Automated_Drilling_System_EN.docx / .pdf   # full thesis (English)
-│   ├── Operating_Flow.md                                      # PLC operating flow (Mermaid)
-│   └── images/                                                # README photos and CAD previews
-├── media/
-│   ├── demo.gif                     # 6x time-lapse preview
-│   ├── Operating_Video_preview.mp4  # compressed 480p, 10 MB
-│   └── Operating_Video.mp4          # original 720p, 76 MB
-├── code/
-│   ├── plc/
-│   │   ├── Main_Program.gxw         # final control program (GX Works2, 25 Dec 2025)
-│   │   └── printout/                # ladder printout (PDF, 18 Dec 2025)
-│   └── hmi/                         # GT Designer 3 workspace
-└── cad/
-    ├── 3d/
-    │   ├── nx-prt/                  # Siemens NX parts 13–21
-    │   ├── stl/                     # STL meshes (3D preview on GitHub)
-    │   └── GCode_3D_Printed_Parts.zip
-    └── 2d/
-        ├── dwg/                     # AutoCAD wiring diagrams
-        └── pdf/                     # A3 PDF exports
-```
-
 ## How to open the files
 
 | File type | Software |
@@ -152,6 +124,34 @@ The nine custom parts of the machine were modelled in Siemens NX and 3D-printed.
 | PLC wiring (FX1N-40MT) | [dwg](cad/2d/dwg/PLC_Wiring.dwg) | [pdf](cad/2d/pdf/PLC_Wiring.pdf) | `daunoiPLC` |
 | Sensor wiring | [dwg](cad/2d/dwg/Sensor_Wiring.dwg) | [pdf](cad/2d/pdf/Sensor_Wiring.pdf) | `daunoiCambien` |
 | Stepper motor and driver wiring | [dwg](cad/2d/dwg/Motor_and_Driver_Wiring.dwg) | [pdf](cad/2d/pdf/Motor_and_Driver_Wiring.pdf) | `daunoiDongcovaDriver` |
+
+## Repository structure
+
+```text
+.
+├── README.md
+├── docs/
+│   ├── Thesis_3DOF_Automated_Drilling_System_EN.docx / .pdf   # full thesis (English)
+│   ├── Operating_Flow.md                                      # PLC operating flow (Mermaid)
+│   └── images/                                                # README photos and CAD previews
+├── media/
+│   ├── demo.gif                     # 6x time-lapse preview
+│   ├── Operating_Video_preview.mp4  # compressed 480p, 10 MB
+│   └── Operating_Video.mp4          # original 720p, 76 MB
+├── code/
+│   ├── plc/
+│   │   ├── Main_Program.gxw         # final control program (GX Works2, 25 Dec 2025)
+│   │   └── printout/                # ladder printout (PDF, 18 Dec 2025)
+│   └── hmi/                         # GT Designer 3 workspace
+└── cad/
+    ├── 3d/
+    │   ├── nx-prt/                  # Siemens NX parts 13–21
+    │   ├── stl/                     # STL meshes (3D preview on GitHub)
+    │   └── GCode_3D_Printed_Parts.zip
+    └── 2d/
+        ├── dwg/                     # AutoCAD wiring diagrams
+        └── pdf/                     # A3 PDF exports
+```
 
 ## Notes on untranslated content
 
