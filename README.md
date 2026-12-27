@@ -137,12 +137,12 @@ The nine custom parts of the machine were modelled in Siemens NX and 3D-printed.
 
 <table>
   <tr>
-    <td width="57%"><a href="cad/2d/pdf/Power_Supply_Wiring.pdf"><img src="docs/images/cad_2d_power_supply_wiring.png" alt="AutoCAD power supply wiring diagram"></a></td>
-    <td width="43%"><a href="cad/2d/pdf/PLC_Wiring.pdf"><img src="docs/images/cad_2d_plc_wiring_detail.png" alt="Detail of the AutoCAD PLC wiring diagram"></a></td>
+    <td width="50%"><a href="cad/2d/pdf/Motor_and_Driver_Wiring.pdf"><img src="docs/images/cad_2d_motor_and_driver_wiring.png" alt="AutoCAD stepper motor and driver wiring diagram"></a></td>
+    <td width="50%"><a href="cad/2d/pdf/PLC_Wiring.pdf"><img src="docs/images/cad_2d_plc_wiring.png" alt="AutoCAD PLC wiring diagram"></a></td>
   </tr>
   <tr>
-    <td align="center"><sub>Power supply wiring (full A3 sheet)</sub></td>
-    <td align="center"><sub>PLC wiring, detail: FX1N-40MT inputs and outputs</sub></td>
+    <td align="center"><sub>Stepper motor and driver wiring</sub></td>
+    <td align="center"><sub>PLC wiring (FX1N-40MT)</sub></td>
   </tr>
 </table>
 
