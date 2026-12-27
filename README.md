@@ -44,7 +44,7 @@ A three-degree-of-freedom (3-DOF) X-Y-Z drilling machine with automatic pneumati
 
 ```mermaid
 flowchart TD
-    A["Operator enters X, Y, Z and depth on the HMI"] --> B["START"]
+    A["Choose drilling coordinates (X, Y)"] --> B["START"]
     B --> C["Home X, Y, Z axes, then clamp the workpiece"]
     C --> D["Move the table to X, Y"]
     D --> E["Z fast approach (600 Hz)"]
@@ -81,7 +81,7 @@ Screen labels (Vietnamese → English): *Toạ độ X/Y/Z đặt* = set X/Y/Z (
 ├── docs/
 │   ├── Thesis_3DOF_Automated_Drilling_System_EN.docx / .pdf   # full thesis (English)
 │   ├── Operating_Flow.md                                      # PLC operating flow (Mermaid)
-│   └── images/                                                # README photos
+│   └── images/                                                # README photos and CAD previews
 ├── media/
 │   ├── demo.gif                     # 6x time-lapse preview
 │   ├── Operating_Video_preview.mp4  # compressed 480p, 10 MB
@@ -116,6 +116,11 @@ Screen labels (Vietnamese → English): *Toạ độ X/Y/Z đặt* = set X/Y/Z (
 
 The nine custom parts of the machine were modelled in Siemens NX and 3D-printed. Each part has an NX model, an STL mesh and its printer G-code (zipped).
 
+<p align="center">
+  <img src="docs/images/cad_3d_parts.png" alt="Rendered 3D models of six custom parts" width="860"><br>
+  <em>Six of the nine custom parts, rendered from the STL files (not to the same scale).</em>
+</p>
+
 | No. | Part | Original NX name | Size (mm) |
 |---|---|---|---|
 | 13 | [Drill bit mount](cad/3d/stl/13_Drill_Bit_Mount.stl) | `13GaMuiKhoanMoiMoi` | 85 × 120 × 15.5 |
@@ -129,6 +134,17 @@ The nine custom parts of the machine were modelled in Siemens NX and 3D-printed.
 | 21 | [Vise movable jaw](cad/3d/stl/21_Vise_Movable_Jaw.stl) | `21MaDongEto` | 150 × 48 × 60 |
 
 ## Wiring diagrams
+
+<table>
+  <tr>
+    <td width="57%"><a href="cad/2d/pdf/Power_Supply_Wiring.pdf"><img src="docs/images/cad_2d_power_supply_wiring.png" alt="AutoCAD power supply wiring diagram"></a></td>
+    <td width="43%"><a href="cad/2d/pdf/PLC_Wiring.pdf"><img src="docs/images/cad_2d_plc_wiring_detail.png" alt="Detail of the AutoCAD PLC wiring diagram"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Power supply wiring (full A3 sheet)</sub></td>
+    <td align="center"><sub>PLC wiring, detail: FX1N-40MT inputs and outputs</sub></td>
+  </tr>
+</table>
 
 | Drawing | DWG | PDF | Original name |
 |---|---|---|---|
