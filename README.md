@@ -62,28 +62,6 @@ The full rung-by-rung flow is in [`docs/Operating_Flow.md`](docs/Operating_Flow.
 
 Screen labels (Vietnamese → English): *Toạ độ X/Y/Z đặt* = set X/Y/Z (mm) · *Độ sâu đặt* = drilling depth (mm) · *Tốc độ khoan* = spindle speed (rpm) · *Khoan thuận / ngược* = spindle forward / reverse · *Operating / Error* = status lamps · *Limit X±, Y±, Z±* = travel-limit indicators · *Jog X±, Y±, Z±* = manual jog.
 
-## Tech stack
-
-| Area | Tools / hardware |
-|---|---|
-| Mechanical design | Siemens NX 12 (`.prt`), STL export, fused deposition modelling (FDM) 3D printing (G-code) |
-| Electrical design | AutoCAD (`.dwg`) wiring diagrams |
-| PLC | Mitsubishi FX1N-40MT, GX Works2, ladder logic (`DZRN`, `DPLSY`, high-speed counter) |
-| HMI | Mitsubishi GOT2000, GT Designer 3 |
-| Actuators | 3 × NEMA 23 stepper motors + drivers, 795 direct current (DC) spindle motor, Airtac 5/2 valve + slide cylinder |
-| Sensors | 9 × U-shaped optical sensors (home + limits), 100 PPR incremental encoder, emergency stop |
-
-## How to open the files
-
-| File type | Software |
-|---|---|
-| `.stl` | GitHub's built-in 3D viewer, or any slicer (Cura, PrusaSlicer) |
-| `.prt` | Siemens NX 12 or newer |
-| `.gxw` | Mitsubishi GX Works2 |
-| HMI workspace | Mitsubishi GT Designer 3: open `code/hmi/workspacelist.xml` |
-| `.dwg` | AutoCAD, or the free Autodesk DWG TrueView |
-| `.gcode` | Unzip `cad/3d/GCode_3D_Printed_Parts.zip`, then load into the printer or a G-code viewer |
-
 ## 3D-printed parts
 
 The nine custom parts of the machine were modelled in Siemens NX and 3D-printed. Each part has an NX model, an STL mesh and its printer G-code (zipped).
@@ -125,6 +103,17 @@ The nine custom parts of the machine were modelled in Siemens NX and 3D-printed.
 | Sensor wiring | [dwg](cad/2d/dwg/Sensor_Wiring.dwg) | [pdf](cad/2d/pdf/Sensor_Wiring.pdf) | `daunoiCambien` |
 | Stepper motor and driver wiring | [dwg](cad/2d/dwg/Motor_and_Driver_Wiring.dwg) | [pdf](cad/2d/pdf/Motor_and_Driver_Wiring.pdf) | `daunoiDongcovaDriver` |
 
+## Tech stack
+
+| Area | Tools / hardware |
+|---|---|
+| Mechanical design | Siemens NX 12 (`.prt`), STL export, fused deposition modelling (FDM) 3D printing (G-code) |
+| Electrical design | AutoCAD (`.dwg`) wiring diagrams |
+| PLC | Mitsubishi FX1N-40MT, GX Works2, ladder logic (`DZRN`, `DPLSY`, high-speed counter) |
+| HMI | Mitsubishi GOT2000, GT Designer 3 |
+| Actuators | 3 × NEMA 23 stepper motors + drivers, 795 direct current (DC) spindle motor, Airtac 5/2 valve + slide cylinder |
+| Sensors | 9 × U-shaped optical sensors (home + limits), 100 PPR incremental encoder, emergency stop |
+
 ## Repository structure
 
 ```text
@@ -152,6 +141,17 @@ The nine custom parts of the machine were modelled in Siemens NX and 3D-printed.
         ├── dwg/                     # AutoCAD wiring diagrams
         └── pdf/                     # A3 PDF exports
 ```
+
+## How to open the files
+
+| File type | Software |
+|---|---|
+| `.stl` | GitHub's built-in 3D viewer, or any slicer (Cura, PrusaSlicer) |
+| `.prt` | Siemens NX 12 or newer |
+| `.gxw` | Mitsubishi GX Works2 |
+| HMI workspace | Mitsubishi GT Designer 3: open `code/hmi/workspacelist.xml` |
+| `.dwg` | AutoCAD, or the free Autodesk DWG TrueView |
+| `.gcode` | Unzip `cad/3d/GCode_3D_Printed_Parts.zip`, then load into the printer or a G-code viewer |
 
 ## Notes on untranslated content
 
