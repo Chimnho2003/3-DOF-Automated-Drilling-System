@@ -64,7 +64,7 @@ Screen labels (Vietnamese → English): *Toạ độ X/Y/Z đặt* = set X/Y/Z (
 
 ## 3D-printed parts
 
-The nine custom parts of the machine were modelled in Siemens NX and 3D-printed. Each part has an NX model, an STL mesh and its printer G-code (zipped).
+The nine custom parts of the machine were modelled in Siemens NX and 3D-printed. Each part has an NX model and an STL mesh.
 
 <p align="center">
   <img src="docs/images/cad_3d_parts.png" alt="Rendered 3D models of six custom parts" width="860"><br>
@@ -135,8 +135,7 @@ The nine custom parts of the machine were modelled in Siemens NX and 3D-printed.
 └── cad/
     ├── 3d/
     │   ├── nx-prt/                  # Siemens NX parts 13–21
-    │   ├── stl/                     # STL meshes (3D preview on GitHub)
-    │   └── GCode_3D_Printed_Parts.zip
+    │   └── stl/                     # STL meshes (3D preview on GitHub)
     └── 2d/
         ├── dwg/                     # AutoCAD wiring diagrams
         └── pdf/                     # A3 PDF exports
