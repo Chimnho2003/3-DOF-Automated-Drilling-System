@@ -107,11 +107,11 @@ The nine custom parts of the machine were modelled in Siemens NX and 3D-printed.
 
 | Area | Tools / hardware |
 |---|---|
-| Mechanical design | Siemens NX 12 (`.prt`), STL export, fused deposition modelling (FDM) 3D printing (G-code) |
+| Mechanical design | Siemens NX 12 (`.prt`), STL export |
 | Electrical design | AutoCAD (`.dwg`) wiring diagrams |
 | PLC | Mitsubishi FX1N-40MT, GX Works2, ladder logic (`DZRN`, `DPLSY`, high-speed counter) |
 | HMI | Mitsubishi GOT2000, GT Designer 3 |
-| Actuators | 3 × NEMA 23 stepper motors + drivers, 795 direct current (DC) spindle motor, Airtac 5/2 valve + slide cylinder |
+| Actuators | 3 × NEMA 23 stepper motors + drivers TB6600, 795 direct current (DC) spindle motor, 3 lead screws, Airtac 5/2 valve + slide cylinder, 24 VDC air compressor |
 | Sensors | 9 × U-shaped optical sensors (home + limits), 100 PPR incremental encoder, emergency stop |
 
 ## Repository structure
@@ -142,23 +142,11 @@ The nine custom parts of the machine were modelled in Siemens NX and 3D-printed.
         └── pdf/                     # A3 PDF exports
 ```
 
-## How to open the files
-
-| File type | Software |
-|---|---|
-| `.stl` | GitHub's built-in 3D viewer, or any slicer (Cura, PrusaSlicer) |
-| `.prt` | Siemens NX 12 or newer |
-| `.gxw` | Mitsubishi GX Works2 |
-| HMI workspace | Mitsubishi GT Designer 3: open `code/hmi/workspacelist.xml` |
-| `.dwg` | AutoCAD, or the free Autodesk DWG TrueView |
-| `.gcode` | Unzip `cad/3d/GCode_3D_Printed_Parts.zip`, then load into the printer or a G-code viewer |
-
 ## Notes on untranslated content
 
 - **Text inside images.** Photos, screenshots and drawing title blocks in the thesis keep their Vietnamese labels. All editable text was translated, including the control flowchart (Figure 3.36).
 - **AutoCAD drawings (`cad/2d`).** The annotations are in Vietnamese. Key terms: *Sơ đồ đấu nối* = wiring diagram · *Nguồn điện* = power supply · *Cảm biến* = sensor · *Động cơ bước* = stepper motor · *Động cơ khoan* = spindle motor · *Cầu đấu ngõ vào / ngõ ra* = input / output terminal block · *Bơm* = air pump · *Thiết kế / Vẽ / Duyệt* = designed / drawn / approved.
 - **PLC device comments.** These are unaccented Vietnamese (e.g. `CHAY TRUC X THUAN` = "run X axis forward"). The English device list is Table 3.2 of the thesis, and the logic is explained in [`docs/Operating_Flow.md`](docs/Operating_Flow.md).
-- **Ladder printout.** The PDF printout dates from 18 Dec 2025. The final program (`Main_Program.gxw`, 25 Dec 2025) has one change in the ladder logic: the Z-axis scaling is 267 pulses per mm instead of 200.
 - **HMI project.** The screen labels are in Vietnamese (legend above). The folder name `Giao dien` ("Control Interface") is kept because GT Designer references it.
 
 ## Author
